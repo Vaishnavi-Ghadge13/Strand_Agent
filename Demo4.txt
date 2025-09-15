@@ -1,0 +1,4 @@
+Query: Please count the words in: How many words are in this sentence?
+Response: There are 7 words in the given sentence.
+
+--------------------------------------------------
